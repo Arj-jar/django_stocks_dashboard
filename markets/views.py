@@ -8,3 +8,6 @@ def portfolio(request):
 
 def targets(request):
     return render(request, 'targets.html')
+
+def vwap_live(request):
+    return render(request, 'vwap_live.html')

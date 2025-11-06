@@ -21,11 +21,12 @@ stock_dashboard/
 
 - **Responsive Layout**: Built with Bootstrap 5 for a modern, mobile-friendly design
 - **Top Navigation Bar**: Displays app branding and current time
-- **Left Sidebar Navigation**: Quick access to Watchlist, Portfolio, and Targets pages
-- **Three Main Pages**:
+- **Left Sidebar Navigation**: Quick access to all main pages
+- **Four Main Pages**:
   - **Watchlist**: Track stocks you're interested in (to be developed)
   - **Portfolio**: Manage your holdings (to be developed)
   - **Targets**: Set and monitor price targets (to be developed)
+  - **VWAP Live**: Monitor real-time Volume Weighted Average Price (to be developed)
 
 ## Tech Stack
 
@@ -69,6 +70,7 @@ This is a skeleton/framework project. The following features are **placeholder o
 - ⏳ Watchlist functionality (to be developed)
 - ⏳ Portfolio management (to be developed)
 - ⏳ Price targets tracking (to be developed)
+- ⏳ VWAP Live monitoring (to be developed)
 - ⏳ Database models (to be developed)
 - ⏳ Fyers API integration (to be developed)
 - ⏳ User authentication (to be developed)

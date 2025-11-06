@@ -4,12 +4,12 @@
 A Django-based stock market dashboard application skeleton with navigation structure and placeholder pages. Created on October 25, 2025.
 
 ## Project Purpose
-Provide a foundation for a stock market dashboard with three main sections: Watchlist, Portfolio, and Targets. The project is ready for further development with custom logic and API integration.
+Provide a foundation for a stock market dashboard with four main sections: Watchlist, Portfolio, Targets, and VWAP Live. The project is ready for further development with custom logic and API integration.
 
 ## Current State
 - ✅ Django project structure created
 - ✅ Bootstrap-based responsive layout with top navigation and left sidebar
-- ✅ Three placeholder pages configured and working
+- ✅ Four placeholder pages configured and working (Watchlist, Portfolio, Targets, VWAP Live)
 - ✅ PostgreSQL database connection configured (no models yet)
 - ✅ URL routing set up for all pages
 - ✅ Django development server running on port 5000
